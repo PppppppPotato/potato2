@@ -1,0 +1,6 @@
+{
+  "name": "에듀플래너 PRO - 스마트 교무수첩",
+  "description": "교사를 위한 스마트 교무수첩 - 시간표, 업무 To-Do, 연락처 관리, 학생 상담일지 및 Gemini AI 교무 도우미",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
